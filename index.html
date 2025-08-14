@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AS Advocacia | Ana Clara Sgreccia | Advogada em Uberaba-MG</title>
+    <meta name="description" content="Advocacia especializada em Uberaba-MG. Atuação nas áreas Cível, Trabalhista, Penal e Direito Médico. Ética, compromisso e atendimento humanizado. OAB/MG 232.185.">
+    <meta name="keywords" content="Advogada Uberaba, Advocacia Uberaba, Direito Cível, Direito Trabalhista, Direito Penal, Direito Médico, Ana Clara Sgreccia, OAB MG 232185">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600&family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        /* --- RESET & GERAL --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: #333;
+            background-color: #fdfdfd;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Lora', serif;
+            color: #0D2C4B;
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 60px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* --- NAVEGAÇÃO --- */
+        .navbar {
+            background-color: #fff;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            border-bottom: 2px solid #D4AF37;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .nav-logo-text {
+            font-family: 'Lora', serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #0D2C4B;
+            text-decoration: none;
+        }
+
+        .nav-menu {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-menu a {
+            color: #0D2C4B;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-menu a:hover {
+            color: #D4AF37;
+        }
+        
+        /* --- HERO SECTION --- */
+        .hero {
+            background: linear-gradient(rgba(13, 44, 75, 0.8), rgba(13, 44, 75, 0.8)), url('img/ana_formando.jpg') no-repeat center top;
+            background-size: cover;
+            background-attachment: fixed;
+            color: #fff;
+            text-align: center;
+            padding: 150px 20px;
+        }
+
+        .hero h1 {
+            color: #fff;
+            font-size: 3.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin: 20px 0 40px;
+            font-weight: 400;
+        }
+
+        .btn {
+            background-color: #D4AF37;
+            color: #fff;
+            padding: 15px 35px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 700;
+            text-transform: uppercase;
+            transition: background-color 0.3s, transform 0.3s;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background-color: #b39125;
+            transform: translateY(-3px);
+        }
+        
+        /* --- ÁREAS DE ATUAÇÃO --- */
+        #areas {
+            background-color: #f7f9fc;
+        }
+        .areas-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        .area-card {
+            background-color: #fff;
+            padding: 35px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+            border-top: 4px solid #D4AF37;
+        }
+        .area-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+        .area-card .icon {
+            font-size: 3rem;
+            color: #0D2C4B;
+            margin-bottom: 20px;
+        }
+        .area-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+        .area-card p {
+            font-size: 1rem;
+            line-height: 1.6;
+            color: #555;
+        }
+
+        /* --- SOBRE --- */
+        .about-flex {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+            flex-wrap: wrap;
+        }
+        .about-image {
+            flex: 1;
+            min-width: 300px;
+            text-align: center;
+        }
+        .about-image img {
+            width: 100%;
+            max-width: 380px;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .about-text {
+            flex: 1.5;
+            min-width: 300px;
+        }
+        .about-text h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        .about-text p {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+        .about-text strong {
+            color: #0D2C4B;
+        }
+
+        /* --- DIFERENCIAIS --- */
+        #diferenciais {
+            background-color: #0D2C4B;
+        }
+        #diferenciais .section-title, #diferenciais .section-subtitle {
+            color: #fff;
+        }
+        .diferenciais-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        .diferencial-card {
+            background-color: rgba(255,255,255,0.05);
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+            color: #fff;
+        }
+        .diferencial-card i {
+            font-size: 2.5rem;
+            color: #D4AF37;
+            margin-bottom: 20px;
+        }
+        .diferencial-card h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 1.4rem;
+        }
+        
+        /* --- CONTATO --- */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        .contact-info p {
+            display: flex;
+            align-items: flex-start;
+            font-size: 1.1rem;
+            margin-bottom: 25px;
+        }
+        .contact-info i {
+            font-size: 1.3rem;
+            color: #D4AF37;
+            margin-right: 15px;
+            margin-top: 5px;
+            width: 25px;
+        }
+        .map-container {
+            width: 100%;
+            height: 400px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        /* --- FOOTER --- */
+        .footer {
+            background-color: #0D2C4B;
+            color: #ccc;
+            padding: 40px 0;
+            text-align: center;
+        }
+        .footer p {
+            margin: 5px 0;
+        }
+        .footer a {
+            color: #D4AF37;
+            text-decoration: none;
+        }
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        .footer .oab-info {
+            font-weight: bold;
+            color: #fff;
+        }
+        
+        /* --- RESPONSIVIDADE --- */
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none; /* Em um site real, aqui entraria um menu hamburguer */
+            }
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo-text">Ana Clara Sgreccia</a>
+            <ul class="nav-menu">
+                <li><a href="#hero">Início</a></li>
+                <li><a href="#areas">Áreas de Atuação</a></li>
+                <li><a href="#sobre">Sobre Mim</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="hero" class="hero">
+        <h1>Ana Clara De Sousa Sgreccia Morais</h1>
+        <p>Assessoria jurídica pautada pela ética, transparência e dedicação<br>em Uberaba e região.</p>
+        <a href="https://wa.me/5534991980701" target="_blank" class="btn">Fale Agora pelo WhatsApp</a>
+    </header>
+
+    <main>
+        <section id="areas">
+            <div class="container">
+                <h2 class="section-title">Áreas de Atuação</h2>
+                <p class="section-subtitle">Atuação estratégica e personalizada para defender seus direitos e interesses nas mais diversas esferas da justiça.</p>
+                <div class="areas-grid">
+                    <div class="area-card">
+                        <i class="fa-solid fa-scale-balanced icon"></i>
+                        <h3>Direito Cível</h3>
+                        <p>Soluções em contratos, indenizações por danos morais e materiais, direito do consumidor, questões de família e sucessões.</p>
+                    </div>
+                    <div class="area-card">
+                        <i class="fa-solid fa-briefcase icon"></i>
+                        <h3>Direito Trabalhista</h3>
+                        <p>Defesa dos direitos de empregados e empregadores, com foco em reclamações, rescisões, acidentes de trabalho e acordos.</p>
+                    </div>
+                    <div class="area-card">
+                         <i class="fa-solid fa-gavel icon"></i>
+                        <h3>Direito Penal</h3>
+                        <p>Acompanhamento e defesa em todas as fases do processo criminal, garantindo um suporte técnico, combativo e humanizado.</p>
+                    </div>
+                     <div class="area-card">
+                        <i class="fa-solid fa-heart-pulse icon"></i>
+                        <h3>Direito Médico e da Saúde</h3>
+                        <p>Atuação especializada em casos de erro médico, negativas de planos de saúde e defesa dos direitos de pacientes e profissionais.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre">
+            <div class="container">
+                <div class="about-flex">
+                    <div class="about-image">
+                        <img src="img/ana_diploma.jpg" alt="Advogada Ana Clara De Sousa Sgreccia Morais">
+                    </div>
+                    <div class="about-text">
+                        <h2>Compromisso, Experiência e Atendimento Humanizado</h2>
+                        <p>Sou Ana Clara Sgreccia, advogada inscrita na <strong>OAB/MG sob o nº 232.185</strong>. Minha jornada no Direito foi construída sobre uma base sólida de experiência prática, adquirida em <strong>2 anos na Defensoria Pública</strong> e <strong>1 ano e 6 meses no PROCON Municipal</strong>.</p>
+                        <p>Essa vivência em contato direto com as pessoas e seus problemas reais me ensinou que a advocacia vai além das leis: trata-se de entender, acolher e lutar por cada cliente de forma única. Tenho especial aptidão e dedicação ao <strong>Direito Médico e da Saúde</strong>, buscando justiça e amparo em momentos de vulnerabilidade.</p>
+                        <p>Meu compromisso é oferecer uma advocacia combativa, transparente e, acima de tudo, humana.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="diferenciais">
+            <div class="container">
+                <h2 class="section-title">Por que me escolher?</h2>
+                <p class="section-subtitle">Minha advocacia é guiada por pilares que garantem um serviço de excelência e a sua tranquilidade.</p>
+                <div class="diferenciais-grid">
+                    <div class="diferencial-card">
+                        <i class="fa-solid fa-handshake-simple"></i>
+                        <h3>Atendimento Personalizado</h3>
+                        <p>Cada caso é tratado com a máxima atenção, entendendo suas particularidades para construir a melhor estratégia.</p>
+                    </div>
+                    <div class="diferencial-card">
+                        <i class="fa-solid fa-comments"></i>
+                        <h3>Comunicação Clara</h3>
+                        <p>Você será mantido informado sobre cada etapa do seu processo, com uma linguagem clara e acessível.</p>
+                    </div>
+                    <div class="diferencial-card">
+                        <i class="fa-solid fa-bullseye"></i>
+                        <h3>Foco em Resultados</h3>
+                        <p>Atuação estratégica e incansável para alcançar os melhores resultados possíveis para a sua causa.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato">
+            <div class="container">
+                <h2 class="section-title">Entre em Contato</h2>
+                <p class="section-subtitle">Dê o primeiro passo para a solução do seu problema. Agende uma consulta para avaliarmos o seu caso.</p>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <p><i class="fa-solid fa-user-tie"></i> <strong>Ana Clara De Sousa Sgreccia Morais</strong><br>Advogada - OAB/MG 232.185</p>
+                        <p><i class="fa-solid fa-phone"></i><a href="https://wa.me/5534991980701" style="color: #333; text-decoration: none;">(34) 99198-0701 (WhatsApp)</a></p>
+                        <p><i class="fa-solid fa-envelope"></i> <a href="mailto:seuemail@exemplo.com" style="color: #333; text-decoration: none;">seuemail@exemplo.com</a></p>
+                        <p><i class="fa-solid fa-map-marker-alt"></i> <strong>Endereço:</strong><br>Avenida Francisco José de Carvalho, nº 247<br>Parque do Mirante, Uberaba - MG<br>CEP: 38081-470</p>
+                        <a href="https://wa.me/5534991980701" target="_blank" class="btn" style="margin-top: 20px;">Agendar Consulta via WhatsApp</a>
+                    </div>
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3755.770586938227!2d-47.88638188883584!3d-19.72221673322089!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94bad00b8417539b%3A0xf6e3927f8a7353f0!2sAv.%20Francisco%20Jos%C3%A9%20de%20Carvalho%2C%20247%20-%20Parque%20do%20Mirante%2C%20Uberaba%20-%20MG%2C%2038081-470!5e0!3m2!1spt-BR!2sbr!4v1723145892011!5m2!1spt-BR!2sbr" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p><strong>Ana Clara De Sousa Sgreccia Morais - Advocacia e Consultoria</strong></p>
+            <p class="oab-info">OAB/MG 232.185</p>
+            <p>© 2025 - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
